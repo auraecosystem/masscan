@@ -19,7 +19,7 @@ jobs:
         os: [ubuntu-latest, macos-latest]
     steps:
       - name: Checkout masscan
-        uses: actions/checkout@v3
+        uses: actions/checkout@a37ce9120846195fa4ece8f58b268e6043cb2f26 # v3
       - name: Install libpcap-dev
         if: ${{ vars.RUNNER_OS == 'Linux' }}
         run: sudo apt-get install -y libpcap-dev
